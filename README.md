@@ -1,2 +1,2 @@
-# Finals-Hands-On
+# PELEC QUIZ 2
 Quiz 2
